@@ -5,7 +5,7 @@
 ### [開発環境の構築](https://github.com/aktnk/covid19/wiki/%EF%BC%91%EF%BC%8E%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81%AE%E6%A7%8B%E7%AF%89)
 開発に使うPC（ローカル環境）に必要なツールをインストールし、新型コロナウイルス対策サイトを立ち上げます。
 
-### [2.開発の手順](https://github.com/aktnk/covid19/wiki/%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81%AE%E6%A7%8B%E7%AF%89)
+### [開発の手順](https://github.com/aktnk/covid19/wiki/%EF%BC%92%EF%BC%8E%E9%96%8B%E7%99%BA%E3%81%AE%E6%89%8B%E9%A0%86)
 新型コロナウイルス対策サイトのGithub上に登録されたissueの中から、改善を行うissueを決め、改善作業を行います。
 改善が上手くできた暁には、その変更内容を新型コロナウイルス対策サイトに取り込むために変更の提案（所謂プルリクエスト）を行います。
 
