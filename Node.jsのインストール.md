@@ -2,7 +2,9 @@
 
 ## Windowsの場合
 ### Node.jsのダウンロード
-[Node.jsのダウンロードサイト](https://nodejs.org/ja/download/) から、インストール先のOSに合わせ32bit版または、64bit版のWindows Installer(.msi)をダウンロードします。
+[Node.jsのダウンロードサイト](https://nodejs.org/ja/download/) から、下記の条件を満たすWindows Installer(.msi)をダウンロードします。
+* [静岡県版新型コロナウイルス感染症対策サイトのGithubリポジトリの「環境構築の手順」](https://github.com/hiroyuki-ichikawa/covid19#%E7%92%B0%E5%A2%83%E6%A7%8B%E7%AF%89%E3%81%AE%E6%89%8B%E9%A0%86)に記載されたNode.jsバージョン要件:10.19.0以上
+* LTS(Long Term Support)版でインストール先のOSに合わせ32bit版または、64bit版のどちらか
 
 <img src="https://github.com/aktnk/covid19/wiki/image/nodejs_download.png" alt="Windows用インストーラのダウンロード" width="400"/>
 
